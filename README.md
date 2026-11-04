@@ -31,7 +31,7 @@ I am actively expanding my expertise toward a career in Data Analytics, Machine 
       
 ## 🔭 My Projects
 
-- [GIS Projects]![Geomorphological Relief Map](geomorphological-relief-mapping/assets/relief-skeleton-map.png)
+- [GIS Projects]
 - [Exoplanet Classification Project in Python](https://github.com/Kndrxik/exoplanet-classification)
 - [Antarctic Sea Ice Modeling](https://github.com/Kndrxik/antarctic-sea-ice-modeling/)
 - [Cracow Tram Stop Clustering](https://github.com/Kndrxik/Cracow-Tram-Stop-Clustering)
