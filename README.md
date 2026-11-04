@@ -33,6 +33,7 @@ I am actively expanding my expertise toward a career in Data Analytics, Machine 
 
 - **Project A:** [Exoplanet Classification Project in Python](https://github.com/Kndrxik/exoplanet-classification)
 - **Project B:** [Antarctic Sea Ice Modeling](https://github.com/Kndrxik/antarctic-sea-ice-modeling/)
+- **PROJECT C:** [Cracow Tram Stop Clustering](https://github.com/Kndrxik/Cracow-Tram-Stop-Clustering)
   
 ## 🌱 Currently Learning 
 
