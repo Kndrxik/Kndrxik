@@ -21,10 +21,8 @@
 
 ## 🚀 About Me 
 I am a Geoinformatics student at AGH University of Krakow with a strong drive for extracting actionable insights from data. 
-
 Sitting at the intersection of spatial analysis, data science, and mathematical modeling. 
-
-I am actively expanding my expertise toward a career in Data Analytics, Machine Learning, and AI.
+I am actively expanding my expertise toward a career in GIS, Spatial Data Science, Machine Learning, and AI.
 
 <!-- 🌐 Replace "your-username" with your actual GitHub username -->
 <!-- [🏆 Check Out My Full Portfolio Website](https://your-username.github.io/) -->
